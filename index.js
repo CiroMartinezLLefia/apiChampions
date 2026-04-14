@@ -1,10 +1,11 @@
 import express from 'express';
 import routerEquipos from './rutas/equipos.js';
-import "dotenv/config"
+import dotenv from "dotenv";
 import cors from 'cors';
 
 const app = express();
 app.use(cors())
+dotenv.config()
 
 // middleware para rutas
 app.use("/api/equipos", routerEquipos)
