@@ -11,8 +11,7 @@ app.use("/api/equipos", routerEquipos)
 
 app.get("/", (req, res) => {
     res.send("API DE LA REMONTADA VISCA CATALUNYA LLIURE")
-    console.log("PETICION RUEDA")
-    console.log(process.env.EJEMPLO)
+    console.log("PETICION RUEDA", process.env.EJEMPLO)
 })
 
 /*app.get("/api/equipos", (req, res) =>{
