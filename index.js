@@ -1,5 +1,6 @@
 import express from 'express';
 import routerEquipos from './rutas/equipos.js';
+import "dotenv/config"
 import cors from 'cors';
 
 const app = express();
@@ -11,6 +12,7 @@ app.use("/api/equipos", routerEquipos)
 app.get("/", (req, res) => {
     res.send("API DE LA REMONTADA VISCA CATALUNYA LLIURE")
     console.log("PETICION RUEDA")
+    console.log(process.env.EJEMPLO)
 })
 
 /*app.get("/api/equipos", (req, res) =>{
